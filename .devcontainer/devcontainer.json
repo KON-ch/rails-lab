@@ -1,0 +1,6 @@
+{
+  "name": "rails-lab",
+  "dockerComposeFile": "../compose.yml",
+  "service": "web",
+  "workspaceFolder": "/app"
+}
